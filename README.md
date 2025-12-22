@@ -3,10 +3,9 @@
 
 
 ## 📖 Project Overview
-[cite_start]This project, titled **"Arabic Sign Language Recognition Using Deep Convolutional Neural Networks,"** is an automated recognition system designed to classify the 28 static characters of the Arabic alphabet[cite: 1, 12]. [cite_start]The system bridges the communication gap for the deaf community by transforming visual hand gestures into digital text using a deep learning pipeline[cite: 14].
-
+This project, titled **"Arabic Sign Language Recognition Using Deep Convolutional Neural Networks,"** is an automated recognition system designed to classify the 28 static characters of the Arabic alphabet. [cite_start]The system bridges the communication gap for the deaf community by transforming visual hand gestures into digital text using a deep learning pipeline
 ## 🏗️ Model Architecture (CNN)
-The model follows a **Sequential 4-Block CNN** architecture[cite: 17]:
+The model follows a **Sequential 4-Block CNN** architecture:
 * **Feature Extraction:** Four convolutional layers with increasing filter depth from **32 to 256** to capture hierarchical hand morphologies
 * **Optimization:** Utilizes **Batch Normalization** for training stability and **Max-Pooling** for spatial invariance
 * **Regularization:** Two **Dropout (0.5 & 0.3)** layers are integrated to prevent overfitting and improve generalization
@@ -38,12 +37,12 @@ The model was optimized using the **Adam Optimizer** (LR: 0.0005) and monitored 
 <img width="740" height="876" alt="image" src="https://github.com/user-attachments/assets/446a3733-c660-42e1-93b5-76782eb533a9" />
 
 ## 👥 Development Team
-* **Mahmoud Mansour Ibrahim** (ID: 2305255) [cite: 4]
-***Mohamed Reda Mohamed** (ID: 2305315) [cite: 5]
-* [cite_start]**Omar Abdelhady Mohamed** (ID: 2305480) [cite: 6]
-* [cite_start]**Adham Mohamed Oraby** (ID: 2305278) [cite: 7]
-* [cite_start]**Ahmed Zaki Shama** (ID: 2305276) [cite: 8]
-* [cite_start]**Ahmed Hatem Sorour** (ID: 2305275) [cite: 9]
+* **Mahmoud Mansour Ibrahim** (ID: 2305255) 
+* **Mohamed Reda Mohamed** (ID: 2305315) 
+* **Omar Abdelhady Mohamed** (ID: 2305480) 
+* **Adham Mohamed Oraby** (ID: 2305278) 
+* **Ahmed Zaki Shama** (ID: 2305276) 
+* **Ahmed Hatem Sorour** (ID: 2305275) 
 
 ---
 © 2025 ArSL-Net Project | Computer Vision Technical Report
