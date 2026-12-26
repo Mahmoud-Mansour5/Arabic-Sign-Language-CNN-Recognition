@@ -1,9 +1,11 @@
 # ArSL-Net: Arabic Sign Language Recognition using Deep CNN
 
+![ArSL-Net](preview-arsl.png)
+
 
 
 ## 📖 Project Overview
-This project, titled **"Arabic Sign Language Recognition Using Deep Convolutional Neural Networks,"** is an automated recognition system designed to classify the 28 static characters of the Arabic alphabet. [cite_start]The system bridges the communication gap for the deaf community by transforming visual hand gestures into digital text using a deep learning pipeline
+This project, titled **"Arabic Sign Language Recognition Using Deep Convolutional Neural Networks,"** is an automated recognition system designed to classify the 28 static characters of the Arabic alphabet. The system bridges the communication gap for the deaf community by transforming visual hand gestures into digital text using a deep learning pipeline
 ## 🏗️ Model Architecture (CNN)
 The model follows a **Sequential 4-Block CNN** architecture:
 * **Feature Extraction:** Four convolutional layers with increasing filter depth from **32 to 256** to capture hierarchical hand morphologies
